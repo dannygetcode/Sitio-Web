@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/* Paleta: crudo de lana, tinta cálida y un rojo de tinte natural. */
+@theme {
+  --color-crudo: #f7f3ec;
+  --color-papel: #fffdf9;
+  --color-linea: #e4dccf;
+  --color-tinta: #2a2420;
+  --color-suave: #6f655c;
+  --color-granate: #8c2f2b;
+  --color-granate-oscuro: #6e2320;
+  --color-musgo: #4f6b4a;
+  --font-sans: var(--font-texto), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-titulo), ui-serif, Georgia, serif;
+}
+
+html {
+  background: var(--color-crudo);
+  color: var(--color-tinta);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-granate);
+  outline-offset: 2px;
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.375rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 150ms, border-color 150ms, color 150ms;
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+@utility btn-primario {
+  @apply btn bg-granate text-white hover:bg-granate-oscuro;
+}
+
+@utility btn-secundario {
+  @apply btn border border-linea bg-papel text-tinta hover:border-tinta;
+}
+
+@utility btn-fantasma {
+  @apply btn text-suave hover:text-tinta;
+}
+
+@utility campo {
+  @apply w-full rounded-md border border-linea bg-papel px-3 py-2 text-sm text-tinta placeholder:text-suave/60 focus:border-tinta focus:outline-none;
+}
+
+@utility etiqueta {
+  @apply mb-1 block text-sm font-medium text-tinta;
+}
+
+@utility tarjeta {
+  @apply rounded-lg border border-linea bg-papel;
+}
+
+@layer components {
+  .tabla {
+    width: 100%;
+    text-align: left;
+    font-size: 0.875rem;
+  }
+  .tabla th {
+    border-bottom: 1px solid var(--color-linea);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-suave);
+    white-space: nowrap;
+  }
+  .tabla td {
+    border-bottom: 1px solid color-mix(in srgb, var(--color-linea) 70%, transparent);
+    padding: 0.625rem 0.75rem;
+    vertical-align: middle;
+  }
+}

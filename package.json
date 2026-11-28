@@ -1,5 +1,22 @@
 {
-  "dependencies": {
-    "sweetalert2": "^11.12.4"
+  "name": "lanas-de-sali",
+  "private": true,
+  "description": "Tienda en línea de prendas de lana tejidas a mano: API NestJS y web Next.js.",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c red,blue \"npm run dev -w apps/api\" \"npm run dev -w apps/web\"",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "test": "npm test -w apps/api",
+    "e2e": "npm run e2e -w apps/web"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
   }
 }

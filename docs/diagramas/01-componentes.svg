@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1600" height="860" viewBox="0 0 1600 860">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#13232B" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#13232B"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#13232B" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#13232B"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#13232B" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="70" cy="312" r="12" fill="#fff" stroke="#13232B" stroke-width="1.5"/>
+<polyline points="70,324 70,358" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="48,336 92,336" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="50,386 70,358 90,386" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<text x="70.0" y="406.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#13232B">Cliente</text>
+<circle cx="70" cy="572" r="12" fill="#fff" stroke="#13232B" stroke-width="1.5"/>
+<polyline points="70,584 70,618" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="48,596 92,596" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="50,646 70,618 90,646" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<text x="70.0" y="666.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#13232B">Administración</text>
+<rect x="170" y="70" width="470" height="750" fill="none" stroke="#13232B" stroke-width="2.2"/>
+<path d="M170,70 V40 H474.17600000000004 V70" fill="#E3F2F1" stroke="#13232B" stroke-width="2.2"/>
+<text x="182.0" y="61.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="bold" text-anchor="start" fill="#13232B">«contenedor» apps/web · Next.js 16</text>
+<rect x="195" y="85" width="420" height="300" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="207.0" y="107.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">Tienda (Server Components)</text>
+<rect x="220" y="125" width="370" height="70" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="564" y="133" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="137" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="145" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="405.0" y="145.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="405.0" y="164.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Inicio, Catálogo, Producto</text>
+<text x="405.0" y="183.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">fetch sin caché dentro de &lt;Suspense&gt;</text>
+<rect x="220" y="215" width="370" height="70" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="564" y="223" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="227" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="235" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="405.0" y="235.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="405.0" y="254.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Carrito, Checkout, Mi cuenta</text>
+<text x="405.0" y="273.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">Client Components · carrito en localStorage</text>
+<rect x="220" y="305" width="370" height="62" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="564" y="313" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="317" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="325" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="405.0" y="321.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«proxy»</text>
+<text x="405.0" y="340.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">proxy.ts</text>
+<text x="405.0" y="359.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">sin cookie en /cuenta, /checkout, /admin: a /ingresar</text>
+<rect x="195" y="410" width="420" height="150" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="207.0" y="432.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">Panel /admin (Client Components)</text>
+<rect x="220" y="450" width="370" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="564" y="458" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="462" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="560" y="470" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="405.0" y="475.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="405.0" y="494.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Resumen, Pedidos, Productos</text>
+<text x="405.0" y="513.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">Clientes, Auditoría</text>
+<rect x="195" y="600" width="420" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="405.0" y="625.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«config»</text>
+<text x="405.0" y="644.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">rewrites /api/* → API_INTERNA</text>
+<text x="405.0" y="663.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">mismo origen: la cookie viaja sin CORS</text>
+<path d="M195,710 H601 L615,724 V790 H195 Z" fill="#FFF8E6" stroke="#13232B" stroke-width="1.2"/>
+<path d="M601,710 V724 H615" fill="none" stroke="#13232B" stroke-width="1.1"/>
+<text x="205.0" y="732.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">La web no tiene lógica de negocio:</text>
+<text x="205.0" y="750.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">precios, stock y permisos los decide</text>
+<text x="205.0" y="768.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">siempre la API.</text>
+<rect x="720" y="70" width="560" height="750" fill="none" stroke="#13232B" stroke-width="2.2"/>
+<path d="M720,70 V40 H1016.1120000000001 V70" fill="#E3F2F1" stroke="#13232B" stroke-width="2.2"/>
+<text x="732.0" y="61.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="bold" text-anchor="start" fill="#13232B">«contenedor» apps/api · NestJS 11</text>
+<rect x="745" y="85" width="510" height="150" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="757.0" y="107.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">Transversal</text>
+<rect x="770" y="125" width="220" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="880.0" y="145.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«guard»</text>
+<text x="880.0" y="164.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">GuardiaSesion</text>
+<text x="880.0" y="183.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">JWT en cookie</text>
+<text x="880.0" y="202.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">versión de token, roles</text>
+<rect x="1010" y="125" width="220" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1120.0" y="145.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«filter»</text>
+<text x="1120.0" y="164.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">FiltroErrores</text>
+<text x="1120.0" y="183.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">{estado, codigo,</text>
+<text x="1120.0" y="202.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">mensaje, detalles}</text>
+<rect x="745" y="260" width="510" height="400" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="757.0" y="282.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">Módulos por dominio</text>
+<rect x="770" y="300" width="220" height="66" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="964" y="308" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="312" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="320" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="880.0" y="318.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="880.0" y="337.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloAuth</text>
+<text x="880.0" y="356.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">registro, login, logout</text>
+<rect x="1010" y="300" width="220" height="66" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="1204" y="308" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="312" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="320" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="1120.0" y="318.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1120.0" y="337.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloCatalogo</text>
+<text x="1120.0" y="356.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">productos, categorías</text>
+<rect x="770" y="390" width="220" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="964" y="398" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="402" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="410" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="880.0" y="405.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="880.0" y="424.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloPedidos</text>
+<text x="880.0" y="443.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">cotizar, crear (transacción)</text>
+<text x="880.0" y="462.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">cambiarEstado, vencer</text>
+<rect x="1010" y="390" width="220" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="1204" y="398" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="402" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="410" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="1120.0" y="405.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1120.0" y="424.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloPagos</text>
+<text x="1120.0" y="443.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">ProveedorPago</text>
+<text x="1120.0" y="462.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">webhook reservado (501)</text>
+<rect x="770" y="494" width="220" height="66" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="964" y="502" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="506" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="960" y="514" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="880.0" y="512.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="880.0" y="531.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloAdmin</text>
+<text x="880.0" y="550.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">resumen, CRUD, auditoría</text>
+<rect x="1010" y="494" width="220" height="66" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="1204" y="502" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="506" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1200" y="514" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="1120.0" y="512.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1120.0" y="531.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ModuloSalud</text>
+<text x="1120.0" y="550.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">GET /api/salud</text>
+<rect x="770" y="584" width="460" height="56" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1000.0" y="597.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«library»</text>
+<text x="1000.0" y="616.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">dominio/ · estados.ts, totales.ts</text>
+<text x="1000.0" y="635.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">reglas puras, sin dependencias</text>
+<rect x="745" y="690" width="510" height="100" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1000.0" y="715.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«library»</text>
+<text x="1000.0" y="734.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Drizzle ORM</text>
+<text x="1000.0" y="753.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">node-postgres con DATABASE_URL</text>
+<text x="1000.0" y="772.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">PGlite (WebAssembly) en desarrollo y pruebas</text>
+<path d="M1360,342 V448 A100.0,12 0 0 0 1560,448 V342" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<ellipse cx="1460.0" cy="342" rx="100.0" ry="12" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1460.0" y="378.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«database»</text>
+<text x="1460.0" y="397.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">PostgreSQL 17</text>
+<text x="1460.0" y="416.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">10 tablas</text>
+<text x="1460.0" y="435.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">migraciones al arrancar</text>
+<path d="M1360,572 V658 A100.0,12 0 0 0 1560,658 V572" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<ellipse cx="1460.0" cy="572" rx="100.0" ry="12" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1460.0" y="598.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«database»</text>
+<text x="1460.0" y="617.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">PGlite</text>
+<text x="1460.0" y="636.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">.datos/pglite</text>
+<text x="1460.0" y="655.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">o memory://</text>
+<polyline points="105,330 195,330" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="150.0" y="320.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTPS</text>
+<polyline points="105,590 150,590 150,490 195,490" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="128.0" y="580.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTPS</text>
+<polyline points="615,640 700,640 700,430 770,430" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="667.8" y="529.5" width="64.5" height="16.5" fill="#fff"/>
+<text x="700.0" y="540.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP /api</text>
+<polyline points="590,160 660,160 660,248 1120,248 1120,300" fill="none" stroke="#13232B" stroke-width="1.50" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="792.8" y="229.5" width="194.5" height="16.5" fill="#fff"/>
+<text x="890.0" y="240.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">fetch del servidor (catálogo)</text>
+<polyline points="1255,740 1300,740 1300,395 1360,395" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="1305.0" y="385.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">SQL</text>
+<polyline points="1255,760 1320,760 1320,615 1360,615" fill="none" stroke="#13232B" stroke-width="1.50" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="1325.0" y="605.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">dev</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1500" height="640" viewBox="0 0 1500 640">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#13232B" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#13232B"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#13232B" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#13232B"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#13232B" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M20,200 L36,184 H236 V304 L220,320" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<path d="M220,200 L236,184" stroke="#13232B" stroke-width="1.6"/>
+<rect x="20" y="200" width="200" height="120" rx="0" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="120.0" y="222.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«device»</text>
+<text x="120.0" y="241.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Navegador</text>
+<path d="M300,40 L316,24 H1476 V584 L1460,600" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<path d="M1460,40 L1476,24" stroke="#13232B" stroke-width="1.6"/>
+<rect x="300" y="40" width="1160" height="560" rx="0" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="880.0" y="62.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«execution environment»</text>
+<text x="880.0" y="81.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Docker Compose (un servidor o local)</text>
+<rect x="340" y="150" width="260" height="110" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="470.0" y="171.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«container»</text>
+<text x="470.0" y="190.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">web</text>
+<text x="470.0" y="209.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">node:22-alpine</text>
+<text x="470.0" y="228.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">Next.js standalone</text>
+<text x="470.0" y="247.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">puerto 3000 publicado</text>
+<rect x="690" y="150" width="260" height="110" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="820.0" y="171.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«container»</text>
+<text x="820.0" y="190.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">api</text>
+<text x="820.0" y="209.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">node:22-alpine</text>
+<text x="820.0" y="228.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">NestJS · usuario node</text>
+<text x="820.0" y="247.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">puerto 4000 interno</text>
+<path d="M1060,152 V258 A110.0,12 0 0 0 1280,258 V152" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<ellipse cx="1170.0" cy="152" rx="110.0" ry="12" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1170.0" y="188.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«database»</text>
+<text x="1170.0" y="207.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">postgres</text>
+<text x="1170.0" y="226.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">postgres:17-alpine</text>
+<text x="1170.0" y="245.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">puerto 5432 interno</text>
+<path d="M1060,360 H1264 L1280,376 V440 H1060 Z" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<path d="M1264,360 V376 H1280" fill="none" stroke="#13232B" stroke-width="1.2"/>
+<text x="1170.0" y="385.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«volume»</text>
+<text x="1170.0" y="404.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">datos</text>
+<text x="1170.0" y="423.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">/var/lib/postgresql/data</text>
+<rect x="340" y="360" width="260" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="470.0" y="380.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«container»</text>
+<text x="470.0" y="399.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">caddy (opcional)</text>
+<text x="470.0" y="418.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">HTTPS automático</text>
+<text x="470.0" y="437.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">puertos 80 y 443</text>
+<path d="M690,360 H976 L990,374 V470 H690 Z" fill="#FFF8E6" stroke="#13232B" stroke-width="1.2"/>
+<path d="M976,360 V374 H990" fill="none" stroke="#13232B" stroke-width="1.1"/>
+<text x="700.0" y="382.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">Solo web (o caddy) se publica.</text>
+<text x="700.0" y="400.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">api y postgres quedan en la red</text>
+<text x="700.0" y="418.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">interna. Healthchecks en los tres:</text>
+<text x="700.0" y="436.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">web espera a api; api a postgres.</text>
+<polyline points="220,260 340,260" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<rect x="227.8" y="239.5" width="64.5" height="16.5" fill="#fff"/>
+<text x="260.0" y="250.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTPS 443</text>
+<polyline points="600,205 690,205" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<rect x="612.8" y="184.5" width="64.5" height="16.5" fill="#fff"/>
+<text x="645.0" y="195.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP /api</text>
+<polyline points="950,205 1060,205" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<rect x="976.0" y="184.5" width="58.0" height="16.5" fill="#fff"/>
+<text x="1005.0" y="195.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">TCP 5432</text>
+<polyline points="1170,270 1170,360" fill="none" stroke="#13232B" stroke-width="1.50" stroke-dasharray="6 4"/>
+<polyline points="470,360 470,260" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<rect x="424.8" y="304.5" width="90.5" height="16.5" fill="#fff"/>
+<text x="470.0" y="315.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">reverse_proxy</text>
+<text x="320.0" y="570.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">Variables: DATABASE_URL, JWT_SECRETO, ADMIN_EMAIL, ADMIN_PASSWORD (api) · API_INTERNA al compilar (web)</text>
+</svg>
