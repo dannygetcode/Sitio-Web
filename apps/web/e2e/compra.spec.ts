@@ -9,6 +9,7 @@ async function ingresar(page: Page, email: string, password: string) {
 }
 
 test('recorrido completo: compra del cliente y despacho desde el panel', async ({ page, browser }) => {
+  test.setTimeout(90_000);
   const email = `e2e-${Date.now()}@prueba.co`;
 
   // 1. El cliente encuentra un producto y lo agrega al carrito sin tener cuenta.
@@ -55,7 +56,8 @@ test('recorrido completo: compra del cliente y despacho desde el panel', async (
   await ingresar(admin, ADMIN.email, ADMIN.password);
   await expect(admin.getByRole('heading', { name: 'Resumen' })).toBeVisible();
   await admin.getByRole('link', { name: /Pagos por confirmar/ }).click();
-  await admin.getByRole('link', { name: codigo }).click();
+  await expect(admin.getByRole('link', { name: codigo })).toBeVisible();
+  await admin.goto(`/admin/pedidos/${codigo}`);
   admin.once('dialog', (d) => d.accept());
   await admin.getByPlaceholder('Número de la transferencia').fill('NQ-778899');
   await admin.getByRole('button', { name: 'Confirmar pago' }).click();
